@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dein Weihnachtsgeschenk</title>
+<title>Avora London – dein Weihnachtsgeschenk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -11,30 +11,20 @@
 </head>
 <body>
 <main>
-  <section class="ticket" id="ticket" aria-label="Dein Ticket">
-    <div class="ticket-main">
-      <p class="small">Dein Weihnachtsgeschenk</p>
-      <h1>Ein Abend in London, den du nie vergessen wirst …</h1>
-      <p class="from">Von mir. Für dich.</p>
-    </div>
-    <div class="ticket-stub" id="stub">
-      <p class="admit">Admit two</p>
-      <dl id="stubList"></dl>
-    </div>
-  </section>
-
-  <div class="actions">
-    <button class="btn" id="tearBtn" type="button">Ticket abreißen</button>
-  </div>
-
-  <section class="panel" id="hints" hidden>
-    <h2>Deine Hinweise</h2>
-    <ol id="hintList"></ol>
-    <button class="btn ghost" id="nextBtn" type="button">Nächsten Hinweis aufdecken</button>
+  <section class="ticket" aria-label="Dein Geschenk">
+    <p class="small">Dein Weihnachtsgeschenk</p>
+    <h1><span class="name">Avora</span><span class="place">London</span></h1>
+    <p class="lead">Ein Abend zu zweit, den du nie vergessen wirst.</p>
+    <a class="btn light" id="eventLink" href="https://feverup.com/m/118999" target="_blank" rel="noopener">Zum Event ansehen</a>
   </section>
 
   <section class="panel" id="countdownBox" hidden>
     <p class="count"><span id="days">0</span> Tage bis London</p>
+  </section>
+
+  <section class="panel">
+    <h2>Live-Feed</h2>
+    <div id="feed" aria-live="polite"><p class="muted">Updates werden geladen …</p></div>
   </section>
 
   <section class="panel">
